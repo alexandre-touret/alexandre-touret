@@ -85,4 +85,4 @@ Here is an overview of some of my skills and tools I use on a my daily job:
 
 **Articles**
 
-I regularly post articles on my [personal blog](https://blog.touret.info) and on the [Worldline Engineering blog](https://blog.worldline.tech/).
+I regularly post articles on my [personal blog](https://blog.touret.info).
